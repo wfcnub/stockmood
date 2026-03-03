@@ -1,0 +1,38 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──
+venv/
+.venv/
+env/
+
+# ── Environment / Secrets ──
+.env
+
+# ── Data (local DB + user config) ──
+data/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── Testing ──
+.pytest_cache/
+htmlcov/
+.coverage
+
+# ── HuggingFace model cache (if stored locally) ──
+models/
+
+# ── Streamlit ──
+.streamlit/
